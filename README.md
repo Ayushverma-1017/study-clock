@@ -4,7 +4,7 @@ A lightweight, responsive study timer and live local clock that runs directly in
 
 ## Run it
 
-Open `clock.html` in a modern web browser. No installation or server is required.
+Open `index.html` in a modern web browser. No installation or server is required.
 
 ## Features
 
@@ -15,8 +15,9 @@ Open `clock.html` in a modern web browser. No installation or server is required
 
 ## Project files
 
-- `clock.html` — page structure and links to the stylesheet and script
+- `index.html` — GitHub Pages home page and app structure
 - `clock.css` — layout, colors, and responsive styles
 - `clock.js` — live clock, timer controls, and session persistence
+- `clock.html` — compatibility redirect to `index.html`
 
 The saved session is stored under the `study-clock-session-v1` key in your browser. Clearing this site's browser data removes the saved session.
