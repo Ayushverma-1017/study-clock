@@ -96,4 +96,12 @@
   updateStatus();
   tick();
   window.setInterval(tick, 250);
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {
+        // The clock remains usable when offline app support is unavailable.
+      });
+    });
+  }
 })();
